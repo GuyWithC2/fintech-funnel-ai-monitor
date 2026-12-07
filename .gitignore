@@ -1,0 +1,10 @@
+# fintech-funnel-ai-monitor gitignore
+# PaySim CSV is 493 MB - GitHub blocks files over 100 MB
+# Use a 5,000-row sample for reviewers; load full CSV locally via python script
+
+data/PS_20174392719_1491204439457_log.csv
+data/transactions.csv
+data/users_funnel.csv
+
+# But keep a small sample for reviewers to run the dashboard out of the box
+!data/sample_paysim.csv
